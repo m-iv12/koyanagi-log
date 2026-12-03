@@ -12930,9 +12930,9 @@
   "url": "https://www.youtube.com/watch?v=4YFTRliitHk",
   "thumb": "https://i.ytimg.com/vi/4YFTRliitHk/mqdefault.jpg?v=6b1108b8",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-03T06:17:08Z",
-  "end": null,
+  "end": "2026-12-03T09:58:21Z",
   "own": true
  }
 }
