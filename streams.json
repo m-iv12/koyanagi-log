@@ -15602,5 +15602,19 @@
   "own": true,
   "game": "APEX",
   "collabs": []
+ },
+ {
+  "id": "LNGaBw1Iwxc",
+  "title": "【lol】JG【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-04T08:35:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=LNGaBw1Iwxc",
+  "thumb": "https://i.ytimg.com/vi/LNGaBw1Iwxc/mqdefault.jpg?v=6b127a4d",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "LoL",
+  "collabs": []
  }
 ]
