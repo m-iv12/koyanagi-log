@@ -15616,5 +15616,19 @@
   "own": true,
   "game": "LoL",
   "collabs": []
+ },
+ {
+  "id": "gNBYvwyD5xg",
+  "title": "【lol】JG【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-04T13:03:28Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=gNBYvwyD5xg",
+  "thumb": "https://i.ytimg.com/vi/gNBYvwyD5xg/mqdefault.jpg?v=6b12b82d",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "LoL",
+  "collabs": []
  }
 ]
