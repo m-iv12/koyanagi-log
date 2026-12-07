@@ -15686,5 +15686,25 @@
   "own": true,
   "game": "APEX",
   "collabs": []
+ },
+ {
+  "id": "zObjQJEgj1A",
+  "title": "【APEX】ランク【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-07T12:01:19Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=zObjQJEgj1A",
+  "thumb": "https://i.ytimg.com/vi/zObjQJEgj1A/mqdefault.jpg?v=6b169ec4",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "APEX",
+  "collabs": [
+   {
+    "channel": "ハユン / HaYun【にじさんじ】",
+    "title": "【APEX】 プラスに向かって  W/ハセシン, ロウ【ハユン/にじさんじ】",
+    "url": "https://www.youtube.com/watch?v=i8Va-OLIGk8"
+   }
+  ]
  }
 ]
