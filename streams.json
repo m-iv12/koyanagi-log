@@ -15672,5 +15672,19 @@
   "own": true,
   "game": "APEX",
   "collabs": []
+ },
+ {
+  "id": "rDhALWmXZ9w",
+  "title": "【APEX】ランク【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-07T02:30:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=rDhALWmXZ9w",
+  "thumb": "https://i.ytimg.com/vi/rDhALWmXZ9w/mqdefault.jpg?v=6b16188b",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "APEX",
+  "collabs": []
  }
 ]
