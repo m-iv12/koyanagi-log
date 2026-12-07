@@ -5588,9 +5588,9 @@
   "url": "https://www.youtube.com/watch?v=i8Va-OLIGk8",
   "thumb": "https://i.ytimg.com/vi/i8Va-OLIGk8/mqdefault.jpg?v=6b169c5d",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-07T12:01:41Z",
-  "end": null,
+  "end": "2026-12-07T18:03:25Z",
   "own": false,
   "source": "auto"
  }
