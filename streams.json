@@ -15706,5 +15706,19 @@
     "url": "https://www.youtube.com/watch?v=i8Va-OLIGk8"
    }
   ]
+ },
+ {
+  "id": "48amhED8Y5c",
+  "title": "【APEX】ランク【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-08T12:13:24Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=48amhED8Y5c",
+  "thumb": "https://i.ytimg.com/vi/48amhED8Y5c/mqdefault.jpg?v=6b17f159",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "APEX",
+  "collabs": []
  }
 ]
