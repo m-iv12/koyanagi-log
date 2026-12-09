@@ -15671,7 +15671,14 @@
   "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
   "own": true,
   "game": "APEX",
-  "collabs": []
+  "collabs": [
+   {
+    "channel": "ハユン / HaYun【にじさんじ】",
+    "title": "【APEX】 この中に無限APEXやっている人がいます 【ハユン/にじさんじ】",
+    "url": "https://www.youtube.com/watch?v=AbDloW5ypas",
+    "manual": true
+   }
+  ]
  },
  {
   "id": "rDhALWmXZ9w",
