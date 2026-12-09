@@ -15720,5 +15720,19 @@
   "own": true,
   "game": "APEX",
   "collabs": []
+ },
+ {
+  "id": "APE3yW5xa5w",
+  "title": "【VALORANT】ランク【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-09T01:05:12Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=APE3yW5xa5w",
+  "thumb": "https://i.ytimg.com/vi/APE3yW5xa5w/mqdefault.jpg?v=6b18a7fd",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "VALORANT",
+  "collabs": []
  }
 ]
