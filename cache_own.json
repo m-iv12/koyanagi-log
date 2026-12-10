@@ -13088,5 +13088,19 @@
   "start": "2026-12-09T09:45:36Z",
   "end": "2026-12-09T17:57:28Z",
   "own": true
+ },
+ "3TX6g6c8GFE": {
+  "id": "3TX6g6c8GFE",
+  "title": "【VALORANT】緑とスクリム【小柳ロウ/にじさんじ】",
+  "description": "イラスト　@_140dB\nメンバー　葛葉さん、えいたくん、ぽんぴ、ウェン、ツルギ君\n・┈┈┈┈┈┈┈┈┈・\nhttps://twitter.com/Rou_2434\nメンバーシップ\nhttps://www.youtube.com/channel/UC6WFKwYptsxVue56Lx218vg/join\n・┈┈┈┈┈┈┈┈┈・\n誹謗中傷、伝書鳩等の行為はお控えください。\n他チャンネルで無闇に小柳ロウの名前を出さないでください。\n\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "channel_id": "UC6WFKwYptsxVue56Lx218vg",
+  "url": "https://www.youtube.com/watch?v=3TX6g6c8GFE",
+  "thumb": "https://i.ytimg.com/vi/3TX6g6c8GFE/mqdefault.jpg?v=6b1aa7bc",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-10T13:25:24Z",
+  "end": null,
+  "own": true
  }
 }

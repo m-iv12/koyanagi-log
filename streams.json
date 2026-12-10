@@ -15755,5 +15755,19 @@
   "own": true,
   "game": "VALORANT",
   "collabs": []
+ },
+ {
+  "id": "3TX6g6c8GFE",
+  "title": "【VALORANT】緑とスクリム【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-10T13:25:24Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=3TX6g6c8GFE",
+  "thumb": "https://i.ytimg.com/vi/3TX6g6c8GFE/mqdefault.jpg?v=6b1aa7bc",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "VALORANT",
+  "collabs": []
  }
 ]
