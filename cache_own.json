@@ -13124,11 +13124,11 @@
   "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
   "channel_id": "UC6WFKwYptsxVue56Lx218vg",
   "url": "https://www.youtube.com/watch?v=wuc5TCAOjmU",
-  "thumb": "https://i.ytimg.com/vi/wuc5TCAOjmU/mqdefault.jpg?v=6b1c0218",
+  "thumb": "https://i.ytimg.com/vi/wuc5TCAOjmU/mqdefault.jpg",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-11T14:14:16Z",
-  "end": null,
+  "end": "2026-12-11T16:15:24Z",
   "own": true
  }
 }
