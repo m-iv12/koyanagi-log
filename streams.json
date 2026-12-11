@@ -15783,5 +15783,19 @@
   "own": true,
   "game": "VALORANT",
   "collabs": []
+ },
+ {
+  "id": "wuc5TCAOjmU",
+  "title": "【VALORANT】にじクアドラスクリム【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-11T14:14:16Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=wuc5TCAOjmU",
+  "thumb": "https://i.ytimg.com/vi/wuc5TCAOjmU/mqdefault.jpg?v=6b1c0218",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "VALORANT",
+  "collabs": []
  }
 ]
