@@ -13140,9 +13140,9 @@
   "url": "https://www.youtube.com/watch?v=W3zhSjIqnLE",
   "thumb": "https://i.ytimg.com/vi/W3zhSjIqnLE/mqdefault.jpg?v=6b1ccfb3",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-12T05:05:37Z",
-  "end": null,
+  "end": "2026-12-12T10:49:44Z",
   "own": true
  }
 }
