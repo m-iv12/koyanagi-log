@@ -15853,5 +15853,19 @@
   "own": true,
   "game": "VCR STORY",
   "collabs": []
+ },
+ {
+  "id": "IPctxAWfNOs",
+  "title": "【VCR STORY】瑞雪【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-16T11:20:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=IPctxAWfNOs",
+  "thumb": "https://i.ytimg.com/vi/IPctxAWfNOs/mqdefault.jpg?v=6b227379",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "VCR STORY",
+  "collabs": []
  }
 ]
