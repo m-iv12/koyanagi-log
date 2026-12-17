@@ -15882,5 +15882,19 @@
   "own": true,
   "game": "VCR STORY",
   "collabs": []
+ },
+ {
+  "id": "Zq2NdeGwJpw",
+  "title": "【化研マテリアルCUP】全力で   W.カグラナナ, ロウ【ハユン/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-17T12:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=Zq2NdeGwJpw",
+  "thumb": "https://i.ytimg.com/vi/Zq2NdeGwJpw/mqdefault.jpg?v=6b239d84",
+  "channel": "ハユン / HaYun【にじさんじ】",
+  "own": false,
+  "game": "化研マテリアルCUP",
+  "collabs": []
  }
 ]
