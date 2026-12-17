@@ -15901,9 +15901,9 @@
   "id": "mJJaFzp3KW0",
   "title": "【APEX】化研マテリアルCUP【小柳ロウ/にじさんじ】",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-17T11:11:57Z",
-  "end": null,
+  "end": "2026-12-17T15:28:15Z",
   "url": "https://www.youtube.com/watch?v=mJJaFzp3KW0",
   "thumb": "https://i.ytimg.com/vi/mJJaFzp3KW0/mqdefault.jpg?v=6b23c0e3",
   "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
@@ -15916,5 +15916,19 @@
     "url": "https://www.youtube.com/watch?v=Zq2NdeGwJpw"
    }
   ]
+ },
+ {
+  "id": "0Bq5LGTX9Bo",
+  "title": "【VCR STORY】小雪【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-17T15:32:05Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=0Bq5LGTX9Bo",
+  "thumb": "https://i.ytimg.com/vi/0Bq5LGTX9Bo/mqdefault.jpg?v=6b23ffed",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "VCR STORY",
+  "collabs": []
  }
 ]

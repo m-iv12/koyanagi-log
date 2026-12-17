@@ -13215,6 +13215,20 @@
   "end": "2026-12-17T10:59:25Z",
   "own": true
  },
+ "0Bq5LGTX9Bo": {
+  "id": "0Bq5LGTX9Bo",
+  "title": "【VCR STORY】小雪【小柳ロウ/にじさんじ】",
+  "description": "イラスト　@twyunan\nメンバー　\n・┈┈┈┈┈┈┈┈┈・\nhttps://twitter.com/Rou_2434\nメンバーシップ\nhttps://www.youtube.com/channel/UC6WFKwYptsxVue56Lx218vg/join\n・┈┈┈┈┈┈┈┈┈・\n誹謗中傷、伝書鳩等の行為はお控えください。\n他チャンネルで無闇に小柳ロウの名前を出さないでください。\n\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "channel_id": "UC6WFKwYptsxVue56Lx218vg",
+  "url": "https://www.youtube.com/watch?v=0Bq5LGTX9Bo",
+  "thumb": "https://i.ytimg.com/vi/0Bq5LGTX9Bo/mqdefault.jpg?v=6b23ffed",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-17T15:32:05Z",
+  "end": null,
+  "own": true
+ },
  "mJJaFzp3KW0": {
   "id": "mJJaFzp3KW0",
   "title": "【APEX】化研マテリアルCUP【小柳ロウ/にじさんじ】",
@@ -13224,9 +13238,9 @@
   "url": "https://www.youtube.com/watch?v=mJJaFzp3KW0",
   "thumb": "https://i.ytimg.com/vi/mJJaFzp3KW0/mqdefault.jpg?v=6b23c0e3",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-17T11:11:57Z",
-  "end": null,
+  "end": "2026-12-17T15:28:15Z",
   "own": true
  }
 }
