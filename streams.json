@@ -15887,28 +15887,34 @@
   "id": "QXu_0wA3_c8",
   "title": "【VCR STORY】小雪【小柳ロウ/にじさんじ】",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-17T09:07:44Z",
-  "end": null,
+  "end": "2026-12-17T10:59:25Z",
   "url": "https://www.youtube.com/watch?v=QXu_0wA3_c8",
-  "thumb": "https://i.ytimg.com/vi/QXu_0wA3_c8/mqdefault.jpg?v=6b23a39d",
+  "thumb": "https://i.ytimg.com/vi/QXu_0wA3_c8/mqdefault.jpg",
   "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
   "own": true,
   "game": "VCR STORY",
   "collabs": []
  },
  {
-  "id": "Zq2NdeGwJpw",
-  "title": "【化研マテリアルCUP】全力で   W.カグラナナ, ロウ【ハユン/にじさんじ】",
+  "id": "mJJaFzp3KW0",
+  "title": "【APEX】化研マテリアルCUP【小柳ロウ/にじさんじ】",
   "kind": "stream",
-  "status": "upcoming",
-  "start": "2026-12-17T12:00:00Z",
+  "status": "live",
+  "start": "2026-12-17T11:11:57Z",
   "end": null,
-  "url": "https://www.youtube.com/watch?v=Zq2NdeGwJpw",
-  "thumb": "https://i.ytimg.com/vi/Zq2NdeGwJpw/mqdefault.jpg?v=6b239d84",
-  "channel": "ハユン / HaYun【にじさんじ】",
-  "own": false,
-  "game": "化研マテリアルCUP",
-  "collabs": []
+  "url": "https://www.youtube.com/watch?v=mJJaFzp3KW0",
+  "thumb": "https://i.ytimg.com/vi/mJJaFzp3KW0/mqdefault.jpg?v=6b23c0e3",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "APEX",
+  "collabs": [
+   {
+    "channel": "ハユン / HaYun【にじさんじ】",
+    "title": "【化研マテリアルCUP】全力で   W.カグラナナ, ロウ【ハユン/にじさんじ】",
+    "url": "https://www.youtube.com/watch?v=Zq2NdeGwJpw"
+   }
+  ]
  }
 ]
