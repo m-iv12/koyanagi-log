@@ -15958,5 +15958,19 @@
   "own": true,
   "game": "APEX",
   "collabs": []
+ },
+ {
+  "id": "Q_mshNazYUE",
+  "title": "【VCR STORY】ブースティング雪【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-18T12:48:33Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=Q_mshNazYUE",
+  "thumb": "https://i.ytimg.com/vi/Q_mshNazYUE/mqdefault.jpg?v=6b252a81",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "VCR STORY",
+  "collabs": []
  }
 ]
