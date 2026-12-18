@@ -15935,14 +15935,28 @@
   "id": "XXpxW5CgBA8",
   "title": "【VCR STORY】ブースティング雪【小柳ロウ/にじさんじ】",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-18T09:04:14Z",
-  "end": null,
+  "end": "2026-12-18T10:54:11Z",
   "url": "https://www.youtube.com/watch?v=XXpxW5CgBA8",
-  "thumb": "https://i.ytimg.com/vi/XXpxW5CgBA8/mqdefault.jpg?v=6b24f47a",
+  "thumb": "https://i.ytimg.com/vi/XXpxW5CgBA8/mqdefault.jpg",
   "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
   "own": true,
   "game": "VCR STORY",
+  "collabs": []
+ },
+ {
+  "id": "Fxi5HVGCnL4",
+  "title": "【APEX】スクリム【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-18T11:02:17Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=Fxi5HVGCnL4",
+  "thumb": "https://i.ytimg.com/vi/Fxi5HVGCnL4/mqdefault.jpg?v=6b251123",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "APEX",
   "collabs": []
  }
 ]
