@@ -13299,6 +13299,20 @@
   "end": "2026-12-18T21:00:50Z",
   "own": true
  },
+ "VE6lZJC7WBs": {
+  "id": "VE6lZJC7WBs",
+  "title": "【VCR STORY】灰雪【小柳ロウ/にじさんじ】",
+  "description": "イラスト　@mushikunna\nメンバー　\n・┈┈┈┈┈┈┈┈┈・\nhttps://twitter.com/Rou_2434\nメンバーシップ\nhttps://www.youtube.com/channel/UC6WFKwYptsxVue56Lx218vg/join\n・┈┈┈┈┈┈┈┈┈・\n誹謗中傷、伝書鳩等の行為はお控えください。\n他チャンネルで無闇に小柳ロウの名前を出さないでください。\n\n※未成年者の視聴者の方々は、下記リンク先の注意事項もご覧ください。\nhttps://www.anycolor.co.jp/notice-for-minors",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "channel_id": "UC6WFKwYptsxVue56Lx218vg",
+  "url": "https://www.youtube.com/watch?v=VE6lZJC7WBs",
+  "thumb": "https://i.ytimg.com/vi/VE6lZJC7WBs/mqdefault.jpg?v=6b265d97",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-19T10:40:41Z",
+  "end": null,
+  "own": true
+ },
  "IGhJ4GsRpek": {
   "id": "IGhJ4GsRpek",
   "title": "【APEX】Peace祭【小柳ロウ/にじさんじ】",
@@ -13306,11 +13320,11 @@
   "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
   "channel_id": "UC6WFKwYptsxVue56Lx218vg",
   "url": "https://www.youtube.com/watch?v=IGhJ4GsRpek",
-  "thumb": "https://i.ytimg.com/vi/IGhJ4GsRpek/mqdefault.jpg?v=6b263349",
+  "thumb": "https://i.ytimg.com/vi/IGhJ4GsRpek/mqdefault.jpg",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-19T08:00:59Z",
-  "end": null,
+  "end": "2026-12-19T10:25:32Z",
   "own": true
  }
 }

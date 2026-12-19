@@ -15991,14 +15991,28 @@
   "id": "IGhJ4GsRpek",
   "title": "【APEX】Peace祭【小柳ロウ/にじさんじ】",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-19T08:00:59Z",
-  "end": null,
+  "end": "2026-12-19T10:25:32Z",
   "url": "https://www.youtube.com/watch?v=IGhJ4GsRpek",
-  "thumb": "https://i.ytimg.com/vi/IGhJ4GsRpek/mqdefault.jpg?v=6b263349",
+  "thumb": "https://i.ytimg.com/vi/IGhJ4GsRpek/mqdefault.jpg",
   "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
   "own": true,
   "game": "APEX",
+  "collabs": []
+ },
+ {
+  "id": "VE6lZJC7WBs",
+  "title": "【VCR STORY】灰雪【小柳ロウ/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-19T10:40:41Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=VE6lZJC7WBs",
+  "thumb": "https://i.ytimg.com/vi/VE6lZJC7WBs/mqdefault.jpg?v=6b265d97",
+  "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+  "own": true,
+  "game": "VCR STORY",
   "collabs": []
  }
 ]
